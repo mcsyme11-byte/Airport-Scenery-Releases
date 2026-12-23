@@ -1,0 +1,80 @@
+# Airport Scenery · publishes one release of this repository · © 2026 Malcolm Syme · mcsyme11@gmail.com
+#
+# Started by hand with a tag (cybw-0.1.0), once the developer has said to publish it. The files wait on the branch
+# staged-<tag>, big ones in parts. They are joined and checked, a draft release is made with this repository's
+# own token, downloaded back and compared, and only then published; the branch is deleted last. With "test" ticked the
+# draft is deleted instead and the branch is kept: nothing is published.
+name: Publish release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "The release's tag, such as cybw-0.1.0"
+        required: true
+        type: string
+      test:
+        description: "Test only: make a draft, check it and delete it"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      TAG: ${{ inputs.tag }}
+      TEST: ${{ inputs.test }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: The checking script, from main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main
+          persist-credentials: false
+
+      - name: The staged files
+        uses: actions/checkout@v4
+        with:
+          ref: refs/heads/staged-${{ inputs.tag }}
+          path: staged
+          persist-credentials: false
+
+      - name: Check every file
+        run: |
+          set -eu
+          python3 main/.github/scripts/check_staged.py staged "$TAG" files
+          if gh release view "$TAG" >/dev/null 2>&1; then echo "::error::A release $TAG already exists"; exit 1; fi
+
+      - name: Make the release as a draft (nobody else sees it yet)
+        run: |
+          set -eu
+          gh release create "$TAG" files/* --title "$(cat title.txt)" --notes-file staged/notes.md --target main --draft
+
+      - name: Download it back and compare
+        run: |
+          set -eu
+          gh release download "$TAG" --dir back
+          diff -r files back
+          (cd back && sha256sum --check CHECKSUMS.txt)
+
+      - name: Publish it
+        if: ${{ !inputs.test }}
+        run: gh release edit "$TAG" --draft=false --latest
+
+      - name: "Test only: delete the draft"
+        if: ${{ always() && inputs.test }}
+        run: gh release delete "$TAG" --yes || true
+
+      - name: Delete the staged branch
+        if: ${{ !inputs.test }}
+        run: gh api -X DELETE "repos/$GH_REPO/git/refs/heads/staged-$TAG"
