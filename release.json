@@ -1,0 +1,17 @@
+{
+ "credit": "© 2026 Malcolm Syme · mcsyme11@gmail.com",
+ "tag": "test-0.0.1",
+ "package": "malcolmsyme-airport-test-package",
+ "title": "Workflow test (TEST) 0.0.1",
+ "files": [
+  {
+   "kind": "scenery",
+   "name": "malcolmsyme-airport-test-package-0.0.1.zip",
+   "size": 885,
+   "sha256": "67b6c2f07493b7c9da9839f773fa122cc4dbaec7f241f3bfd35d38ab0000e88c",
+   "parts": [
+    "malcolmsyme-airport-test-package-0.0.1.zip.001"
+   ]
+  }
+ ]
+}
