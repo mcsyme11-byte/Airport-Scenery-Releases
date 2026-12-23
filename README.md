@@ -6,7 +6,9 @@ Airport scenery and GSX Pro profiles for **Microsoft Flight Simulator 2024**, ma
 
 **[Website and downloads](https://mcsyme11-byte.github.io/Airport-Scenery-Releases/)** · [Install steps](https://mcsyme11-byte.github.io/Airport-Scenery-Releases/install.html) · [Terms, privacy and acknowledgements](https://mcsyme11-byte.github.io/Airport-Scenery-Releases/legal.html)
 
-This repository holds the website and the published releases. Each release has the scenery as a zip, the GSX profile as a second zip where there is one, and `CHECKSUMS.txt` with the SHA-256 of each. The status of each airport is on the website.
+**Airport Scenery Manager**, a small Windows app, installs, updates and removes the airports. Its setup file is in the release marked Latest.
+
+This repository holds the website and the published releases. Each airport's release has the scenery as a zip, the GSX profile as a second zip where there is one, and `CHECKSUMS.txt` with the SHA-256 of each. The status of each airport is on the website.
 
 For flight simulation only; never for real-world navigation. An independent project, not made by, endorsed by or affiliated with Microsoft, Asobo Studio, VATSIM, FSDreamTeam, NAV CANADA, Jeppesen or the airports shown.
 

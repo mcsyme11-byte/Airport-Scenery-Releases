@@ -119,9 +119,15 @@ footer p{max-width:none;margin:0 0 10px}
 <header class="top"><div class="wrap"><a class="home" href="index.html"><img src="brand/patch/patch-64.png" alt="" width="36" height="36">Airport Scenery</a><nav aria-label="Pages"><a href="index.html">Airports</a><a href="install.html" aria-current=page>Install</a><a href="legal.html">Legal</a></nav></div></header>
 <main id="main" class="wrap">
 <section class="hero"><h1>Install an airport</h1>
-<p class="lead">For Microsoft Flight Simulator 2024 on a PC, from the Microsoft Store, the Xbox app or Steam.</p>
-<p class="quiet">There is nothing to install yet. These are the steps the first release will use, and they are tested with it before it goes out.</p></section>
-<section><div class="split"><h2>The scenery</h2><ol class="steps">
+<p class="lead">For Microsoft Flight Simulator 2024 on a PC, from the Microsoft Store, the Xbox app or Steam. Use the Manager, or do it by hand.</p>
+<p class="quiet">No airport is ready to install yet. These are the steps the first one will use, and they are tested with it before it goes out.</p></section>
+<section><div class="split"><h2>With the Manager</h2><ol class="steps">
+<li><h3>Download Airport Scenery Manager and open it</h3><p>The file is <code>AirportSceneryManager-Setup.exe</code>. It installs for your Windows user only and needs no administrator rights.</p></li>
+<li><h3>If the browser or Windows warns you</h3><p>The app is new and isn't signed with a paid certificate, so both may stop it. In the browser's download list, choose to keep the file. On the blue Windows screen, select More info, then Run anyway.</p>
+<p class="quiet">To be sure you have the real file, compare its SHA-256 with the one under the download button.</p></li>
+<li><h3>Select Install beside an airport</h3><p>If the simulator is open, the Manager waits until you close it. With GSX Pro on your PC, the airport's GSX profile is installed too.</p></li>
+</ol></div></section>
+<section><div class="split"><h2>The scenery, by hand</h2><ol class="steps">
 <li><h3>Close the simulator</h3><p>It reads the Community folder only when it starts.</p></li>
 <li><h3>Open your Community folder</h3><p>Copy the line for your version, paste it into the address bar of File Explorer and press Enter.</p>
 <span class="lbl">Microsoft Store or Xbox app</span><div class="path"><code>%LOCALAPPDATA%\Packages\Microsoft.Limitless_8wekyb3d8bbwe\LocalCache\Packages\Community</code><button type="button">Copy</button></div>
@@ -132,14 +138,15 @@ footer p{max-width:none;margin:0 0 10px}
 <p>Avoid Extract All here: it normally adds a second folder around the scenery, and the simulator then doesn't find it.</p></li>
 <li><h3>Start the simulator</h3><p>Load the airport at a parking spot and have a look around before you fly there online.</p></li>
 </ol></div></section>
-<section><div class="split"><h2>The GSX profile</h2><div><p>Only if you use GSX Pro. Install the scenery first.</p>
+<section><div class="split"><h2>The GSX profile, by hand</h2><div><p>Only if you use GSX Pro. Install the scenery first.</p>
 <ol class="steps" style="margin-top:24px">
 <li><h3>Open the GSX profile folder</h3><div class="path"><code>%APPDATA%\Virtuali\GSX\MSFS</code><button type="button">Copy</button></div></li>
 <li><h3>Keep one profile per airport</h3><p>If the folder already holds a file for the same airport, move it somewhere safe. With two, GSX may load the wrong one.</p></li>
 <li><h3>Drag the profile in</h3><p>Open the profile's zip and drag what is inside into the folder.</p></li>
 </ol></div></div></section>
 <section><div class="split"><h2>Update or remove</h2><div>
-<p>With the simulator closed, delete the airport's folder from the Community folder. For an update, then drag in the new one. Replacing the whole folder keeps old files from staying behind.</p>
+<p>In the Manager, select Update on the airport, or Details and then Remove. To remove the Manager itself, use Windows Settings, Apps, Installed apps; the airports stay.</p>
+<p>By hand, with the simulator closed, delete the airport's folder from the Community folder. For an update, then drag in the new one. Replacing the whole folder keeps old files from staying behind.</p>
 <ul><li><code>malcolmsyme-airport-cybw-springbank</code></li><li><code>malcolmsyme-airport-cyqf-red-deer</code></li></ul>
 </div></div></section>
 <section><div class="split"><h2>If the airport looks unchanged</h2><div><ul>

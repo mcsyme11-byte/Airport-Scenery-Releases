@@ -1,7 +1,8 @@
 {
  "credit": "© 2026 Malcolm Syme · mcsyme11@gmail.com",
- "about": "Every airport on the public website and every published version. The website is built from this file (public-release/site/build_site.py). A version is added only by 'release.py record', after its release is published and checked.",
+ "about": "The Manager and every airport, with every published version. The website is built from this file (public-release/site/build_site.py), and Airport Scenery Manager reads the copy on the website. A version is added only by 'release.py record', after its release is published and checked.",
  "v": 1,
+ "manager": {"id": "manager", "icao": "MANAGER", "name": "Airport Scenery Manager", "versions": []},
  "airports": [
   {
    "id": "cybw",

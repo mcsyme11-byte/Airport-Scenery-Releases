@@ -69,7 +69,10 @@ jobs:
 
       - name: Publish it
         if: ${{ !inputs.test }}
-        run: gh release edit "$TAG" --draft=false --latest
+        # GitHub's "Latest" label stays on the Manager, which is what a new pilot needs first
+        run: |
+          case "$TAG" in manager-*) latest=true;; *) latest=false;; esac
+          gh release edit "$TAG" --draft=false --latest="$latest"
 
       - name: "Test only: delete the draft"
         if: ${{ always() && inputs.test }}

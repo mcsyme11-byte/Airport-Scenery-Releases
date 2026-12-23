@@ -23,13 +23,14 @@ with open(os.path.join(staged, "release.json"), encoding="utf-8") as f:
     r = json.load(f)
 if r["tag"] != tag:
     stop(f"release.json names the tag {r['tag']}, not {tag}")
-plain = re.compile(r"[a-z0-9][a-z0-9.-]*\.zip(\.\d{3})?")
+manager = tag.startswith("manager-")
+plain = re.compile(r"AirportSceneryManager-Setup\.exe(\.\d{3})?" if manager else r"[a-z0-9][a-z0-9.-]*\.zip(\.\d{3})?")
 expected = {"release.json", "notes.md"} | {p for f in r["files"] for p in f["parts"]}
 found = {n for n in os.listdir(staged) if n != ".git"}
 if expected != found:
     stop("missing or unlisted files: " + ", ".join(sorted(expected ^ found)))
-if [f["kind"] for f in r["files"]] not in (["scenery"], ["scenery", "gsx"]):
-    stop("a release has one scenery file, and at most one GSX profile")
+if [f["kind"] for f in r["files"]] not in ([["manager"]] if manager else [["scenery"], ["scenery", "gsx"]]):
+    stop("a release has one scenery file and at most one GSX profile, or the Manager's setup file")
 os.makedirs(out)
 sums = []
 for f in r["files"]:
@@ -45,6 +46,10 @@ for f in r["files"]:
             joined.write(block)
     if (size, h.hexdigest()) != (f["size"], f["sha256"]):
         stop(f"{f['name']} doesn't match release.json ({size} bytes, SHA-256 {h.hexdigest()})")
+    sums.append(f"{f['sha256']}  {f['name']}\n")
+    print(f"checked {f['name']}: {size} bytes, SHA-256 {f['sha256']}")
+    if manager:
+        continue
     with zipfile.ZipFile(path) as z:
         names = z.namelist()
         if z.testzip():
@@ -59,8 +64,6 @@ for f in r["files"]:
                 stop(f"{f['name']} has no {need}")
     elif any("/" in n or not n.lower().endswith((".ini", ".py")) for n in names):
         stop(f["name"] + " may only hold GSX profile files")
-    sums.append(f"{f['sha256']}  {f['name']}\n")
-    print(f"checked {f['name']}: {size} bytes, SHA-256 {f['sha256']}")
 with open(os.path.join(out, "CHECKSUMS.txt"), "w", encoding="utf-8", newline="\n") as f:
     f.writelines(sums)
 with open(os.path.join(os.path.dirname(os.path.abspath(out)), "title.txt"), "w", encoding="utf-8") as f:
