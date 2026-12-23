@@ -56,6 +56,7 @@ jobs:
           if gh release view "$TAG" >/dev/null 2>&1; then echo "::error::A release $TAG already exists"; exit 1; fi
 
       - name: Make the release as a draft (nobody else sees it yet)
+        id: draft
         run: |
           set -eu
           gh release create "$TAG" files/* --title "$(cat title.txt)" --notes-file staged/notes.md --target main --draft
@@ -75,7 +76,8 @@ jobs:
           gh release edit "$TAG" --draft=false --latest="$latest"
 
       - name: "Test only: delete the draft"
-        if: ${{ always() && inputs.test }}
+        # only a draft this run made: a test with the tag of a published release must never delete that release
+        if: ${{ always() && inputs.test && steps.draft.outcome != 'skipped' }}
         run: gh release delete "$TAG" --yes || true
 
       - name: Delete the staged branch
