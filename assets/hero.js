@@ -6,7 +6,7 @@ const cv=document.querySelector('.hero canvas'); if(!cv) return;
 const g=cv.getContext('2d'), still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let W,H,f,vx,hy,back,seen=true,mx=0,cur=0;
 let seed=7; const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
-const LEN=1043,HALF=15,AIM=230,START=1500,END=290,SECS=46;
+const LEN=1043,HALF=15,AIM=230,START=1250,END=290,SECS=42;
 const lights=[]; const L=(x,z,c,r,y=0)=>lights.push({x,y,z,c,r});
 for(let z=0;z<=LEN;z+=61){L(-HALF-1.5,z,z>LEN-600?'255,214,140':'255,244,220',1);L(HALF+1.5,z,z>LEN-600?'255,214,140':'255,244,220',1)}
 for(let i=-5;i<=5;i++){L(i*3,-2,'120,230,150',1);L(i*3,LEN+2,'240,90,70',.9)}
