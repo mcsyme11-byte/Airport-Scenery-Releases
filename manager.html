@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Airport Scenery Manager</title>
+<meta name="description" content="A small Windows app that installs, updates and removes the Airport Scenery airports in Microsoft Flight Simulator 2024.">
+<meta name="author" content="Malcolm Syme">
+<meta name="theme-color" content="#0D131D">
+<meta property="og:title" content="Airport Scenery Manager">
+<meta property="og:description" content="A small Windows app that installs, updates and removes the Airport Scenery airports in Microsoft Flight Simulator 2024.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mcsyme11-byte.github.io/Airport-Scenery-Releases/manager.html">
+<meta property="og:image" content="https://mcsyme11-byte.github.io/Airport-Scenery-Releases/assets/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="brand/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="brand/patch/patch-64.png">
+<link rel="apple-touch-icon" href="brand/patch/patch-256.png">
+<!-- Airport Scenery · © 2026 Malcolm Syme · mcsyme11@gmail.com -->
+<link rel="stylesheet" href="assets/site.css?v=e75ffcc5">
+<script>document.documentElement.classList.add('js')</script>
+<script src="assets/site.js?v=afab1b1f" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="head"><div class="in"><a class="brand" href="index.html"><img src="brand/patch/patch-64.png" alt="" width="34" height="34">Airport Scenery</a><button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button><nav class="nav" id="nav" aria-label="Pages"><a href="cybw.html">Springbank</a><a href="cyqf.html">Red Deer</a><a href="manager.html" aria-current=page>The Manager</a><a href="install.html">Install</a><a href="help.html">Help</a></nav></div><div class="bar" aria-hidden="true"></div></header>
+<main id="main">
+<section class="ph sp"><div class="in"><div><h1>Airport Scenery Manager</h1><p class="lede">A small Windows app that puts each airport in your simulator's Community folder, keeps it up to date, and takes it out cleanly.</p><div><div class="dlb"><h2>Not out yet</h2><p>Version 0.1.0 is built and in its last tests. The download will be here as soon as it is released.</p><p>Write to <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a> if you would like to hear when it is.</p></div></div></div>
+<div class="rv"><div class="win" data-live><div class="tb"><span><img src="brand/patch/patch-64.png" alt="" width="18" height="18">Airport Scenery Manager</span><span class="x" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1 6h10"/></svg><svg viewBox="0 0 12 12"><path d="M1.5 1.5h9v9h-9z"/></svg><svg viewBox="0 0 12 12"><path d="M1 1l10 10M11 1L1 11"/></svg></span></div><div class="bd"><div class="sd" aria-hidden="true"><div class=on><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3L5 21M15 3l4 18M12 4v3M12 10v4M12 17v4"/></svg>Airports</div><div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 3v5h-5"/></svg>Updates</div><div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h10M18 8h2M4 16h2M10 16h10"/><circle cx="16" cy="8" r="2"/><circle cx="8" cy="16" r="2"/></svg>Settings</div><div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.1"/></svg>Help and about</div></div><div class="mn"><div class="tt"><b>Airports</b><span class="pill simp">MSFS 2024 found</span></div><div class="row"><div class="pp">ZZZB<svg viewBox="0 0 70 70" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M8 14L60 58" stroke="#24314A" stroke-width="3" fill="none"/></svg></div><div class="tx"><div class="tp"><b>Example Regional</b><span class="pill p1 n">Not installed</span></div><p class="l1" aria-live="polite">Version 0.1.0, with a GSX profile.</p><div class="act" style="margin-top:auto"></div></div></div><div class="row"><div class="pp">ZZZC<svg viewBox="0 0 70 70" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M44 4L22 66" stroke="#24314A" stroke-width="3" fill="none"/></svg></div><div class="tx"><div class="tp"><b>Example Strip</b><span class="pill b">In development</span></div><p>An airport that isn't out yet shows how far along it is.</p></div></div></div></div></div><button class="simsw" role="switch" aria-checked="false"><i></i><span>Pretend the simulator is running</span></button></div></div></section>
+<section class="sec"><div class="in two" style="align-items:start"><div class="sh rv"><h2>Careful with your Community folder.</h2><p class="lede">Most pilots have years of add-ons in there. These are the rules the Manager is built and tested to keep.</p></div>
+<ul class="points rv" style="margin-top:6px;gap:30px">
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg><div><b>Nothing changes while MSFS runs</b>An install waits until the simulator and GSX are closed, then starts by itself.</div></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="1.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><div><b>Other add-ons are never touched</b>It writes to and removes only the folders it made. Another scenery for the same airport is reported, never moved.</div></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div><b>Every download is checked first</b>The file has to match its published checksum exactly, or it is deleted and nothing is installed.</div></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h11a5 5 0 0 1 0 10H9"/><path d="M8 5L4 9l4 4"/></svg><div><b>A failed update is undone</b>The old version stays until the new one is complete. If the power goes out half way, the next start puts things right.</div></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v7l8 5v2l-8-2.5v4l2.5 2v1L12 21l-2.5.5v-1l2.5-2v-4L4 17v-2l8-5"/></svg><div><b>Your own GSX profiles stay</b>If you already have a profile for the airport, it is left as it is.</div></li></ul></div></section>
+<section class="sec last"><div class="in"><div class="call rv"><div><h2>Rather do it by hand?</h2><p>Every airport is also a plain zip with one folder to drag into Community.</p></div><div class="btns"><a class="btn main" href="install.html">Install steps</a><a class="btn line" href="install.html#by-hand">By hand</a></div></div></div></section>
+</main>
+<footer class="foot"><div class="in"><div class="g"><div class="fb"><img src="brand/patch/patch-256.png" alt="Airport Scenery mission patch" width="92" height="92"><div><b>Airport Scenery</b>Springbank and Red Deer for Microsoft Flight Simulator 2024, by Malcolm Syme.</div></div><div><h2>Airports</h2><ul><li><a href="cybw.html">Calgary/Springbank</a></li><li><a href="cyqf.html">Red Deer Regional</a></li><li><a href="whats-new.html">What's new</a></li></ul></div><div><h2>Using it</h2><ul><li><a href="manager.html">The Manager</a></li><li><a href="install.html">Install</a></li><li><a href="help.html">Help</a></li><li><a href="legal.html">Terms and privacy</a></li></ul></div><div><h2>More by the developer</h2><ul><li><a href="https://mcsyme11-byte.github.io/Flight-Suite-Releases/">Flight Deck Suite</a></li><li><a href="https://mcsyme11-byte.github.io/HotMic-releases/">Hot Mic</a></li><li><a href="https://mcsyme11-byte.github.io/">Portfolio</a></li></ul></div></div>
+<div class="c"><p>© 2026 Malcolm Syme · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a> · All rights reserved. The idea, design, direction and testing are the developer's; the code is written with Claude, an AI coding assistant.</p>
+<p>For flight simulation only, never for real-world navigation. Not made by, endorsed by or affiliated with Microsoft, Asobo Studio, VATSIM, FSDreamTeam, NAV CANADA, Jeppesen or the airports shown.</p></div></div></footer>
+</body>
+</html>

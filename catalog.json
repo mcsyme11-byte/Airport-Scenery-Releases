@@ -12,6 +12,7 @@
    "package": "malcolmsyme-airport-cybw-springbank",
    "status": "In development",
    "status_note": "The layout is drafted and the first buildings are modelled. Nothing has been built for the simulator yet.",
+   "card": "Flight schools, private hangars and an air-tanker base, just west of Calgary.",
    "intro": "Springbank is a general-aviation airport west of Calgary, with flight schools, private hangars and an air-tanker base in wildfire season. It has no airline gates, so its parking is made up of aprons, flying-club tie-downs and operators' ramps.",
    "parking": "The published chart names no parking at Springbank. Spots will be named by operator or apron and a number.",
    "elevation_ft": 3940,
@@ -19,6 +20,15 @@
    "runways": [
     {"ends": ["17", "35"], "length_ft": 5000, "width_ft": 98, "from": [51.112167, -114.378754], "to": [51.098473, -114.378731], "label_at": 0.36, "label_side": 1},
     {"ends": ["08", "26"], "length_ft": 3423, "width_ft": 100, "from": [51.104805, -114.378532], "to": [51.104801, -114.364059], "label_at": 0.55, "label_side": 1, "nudge": {"08": [-34, 0]}}
+   ],
+   "progress": [
+    ["done", "Research", "Every source and its edition date written down"],
+    ["now", "Layout", "Drawn from the current chart, being reviewed"],
+    ["now", "Buildings", "Two modelled so far"],
+    ["next", "Scenery", "Built and seen in the simulator"],
+    ["next", "GSX profile", "Made at the finished stands"],
+    ["next", "Test flights", "Checked sign by sign against the chart"],
+    ["next", "Release", "In the Manager and on this website"]
    ],
    "source": "NAV CANADA, Canadian Airport Charts, CYBW aerodrome chart, edition of Oct 29 to Dec 24, 2026",
    "versions": []
@@ -31,6 +41,7 @@
    "package": "malcolmsyme-airport-cyqf-red-deer",
    "status": "Planned",
    "status_note": "Red Deer follows Springbank. The first research is done; the layout is not drawn yet.",
+   "card": "Between Calgary and Edmonton. Its main runway was lengthened in 2016, and its terminal enlarged in 2024.",
    "intro": "Red Deer Regional lies between Calgary and Edmonton. Its main runway was lengthened in 2016 and widened in 2023, and its terminal was enlarged in 2024, so the scenery will follow the airport as it is now.",
    "parking": "Stand names will come from the published charts once they have been checked against the current edition.",
    "elevation_ft": 2968,
@@ -38,6 +49,15 @@
    "runways": [
     {"ends": ["17", "35"], "length_ft": 7500, "width_ft": 150, "from": [52.196572, -113.892613], "to": [52.176, -113.892613], "label_at": 0.36, "label_side": 1, "nudge": {"35": [20, -26]}},
     {"ends": ["12", "30"], "length_ft": 3454, "width_ft": 100, "from": [52.179463, -113.900432], "to": [52.173393, -113.88857], "label_at": 0.3, "label_side": -1}
+   ],
+   "progress": [
+    ["done", "Research", "First pass done, Nov 2026"],
+    ["next", "Layout", "Starts when Springbank's is settled"],
+    ["next", "Buildings", "The enlarged terminal gets its own model"],
+    ["next", "Scenery", "Built and seen in the simulator"],
+    ["next", "GSX profile", "Made at the finished stands"],
+    ["next", "Test flights", "Checked sign by sign against the chart"],
+    ["next", "Release", "In the Manager and on this website"]
    ],
    "source": "Jeppesen airport chart 10-9, dated Apr 11, 2025; still to be checked against the current NAV CANADA chart",
    "versions": []

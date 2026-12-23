@@ -6,132 +6,42 @@
 <title>Calgary/Springbank (CYBW) · Airport Scenery</title>
 <meta name="description" content="Calgary/Springbank (CYBW) scenery and GSX Pro profile for Microsoft Flight Simulator 2024. In development.">
 <meta name="author" content="Malcolm Syme">
-<meta name="theme-color" content="#0F1520">
+<meta name="theme-color" content="#0D131D">
 <meta property="og:title" content="Calgary/Springbank (CYBW) · Airport Scenery">
 <meta property="og:description" content="Calgary/Springbank (CYBW) scenery and GSX Pro profile for Microsoft Flight Simulator 2024. In development.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mcsyme11-byte.github.io/Airport-Scenery-Releases/cybw.html">
-<meta property="og:image" content="https://mcsyme11-byte.github.io/Airport-Scenery-Releases/brand/patch/patch-512.png">
+<meta property="og:image" content="https://mcsyme11-byte.github.io/Airport-Scenery-Releases/assets/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="brand/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="brand/patch/patch-64.png">
+<link rel="apple-touch-icon" href="brand/patch/patch-256.png">
 <!-- Airport Scenery · © 2026 Malcolm Syme · mcsyme11@gmail.com -->
-<style>/* Airport Scenery website · © 2026 Malcolm Syme · mcsyme11@gmail.com
-   Colours and type: docs/DESIGN.md. Pages are navy; every airport plan is a cream drawing sheet with a navy title bar,
-   like the project's layout drawings. */
-:root{
-  --bg:#141B26;--bar:#0F1520;--panel:#1A2333;--line:#2A3446;
-  --brass:#C0A062;--brass-hi:#E2C88E;--brass-dim:#7E6A45;
-  --ink:#EDE6D3;--ink2:#B4AFA2;--muted:#98A0AB;
-  --sheet:#F7F4EC;--sheet-ink:#1D222B;--sheet-muted:#5E6775;--sheet-brass:#7A5F2B;--navy2:#24314A;
-  --serif:Georgia,Gelasio,"Times New Roman",serif;--mono:Consolas,ui-monospace,Menlo,monospace;
-  color-scheme:dark;
-}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--serif);font-variant-numeric:lining-nums}
-a{color:var(--brass-hi);text-underline-offset:3px}
-a:hover{color:var(--ink)}
-:focus-visible{outline:2px solid var(--brass-hi);outline-offset:3px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.skip{position:absolute;left:-999px}
-.skip:focus{left:12px;top:12px;z-index:9;background:var(--ink);color:var(--bg);padding:8px 12px}
-
-header.top{background:var(--bar);border-bottom:1px solid var(--brass-dim)}
-header.top .wrap{display:flex;align-items:center;gap:8px 28px;min-height:64px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
-.home{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-size:19px;margin-right:auto}
-.home img{width:36px;height:36px;display:block}
-nav{display:flex;flex-wrap:wrap;gap:0 22px}
-nav a{color:var(--ink2);text-decoration:none;padding:10px 0;font-size:16px;border-bottom:1px solid transparent}
-nav a:hover,nav a[aria-current]{color:var(--brass-hi);border-color:var(--brass)}
-
-h1,h2,h3{font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
-h1{font-size:clamp(33px,5.4vw,54px)}
-h2{font-size:clamp(25px,3.2vw,33px)}
-h3{font-size:21px}
-p{margin:14px 0 0;max-width:68ch}
-.lead{font-size:clamp(17px,2vw,20px);color:var(--ink2);line-height:1.55}
-section{padding:64px 0 0}
-main.wrap{padding-bottom:84px}
-.hero{padding-top:56px}
-.quiet{color:var(--muted);font-size:15.5px}
-code{font:14px/1.5 var(--mono);color:var(--brass-hi);overflow-wrap:anywhere}
-
-/* the drawing sheet */
-.sheet{background:var(--sheet);color:var(--sheet-ink);margin:40px 0 0;border:1px solid var(--brass-dim)}
-.sheet .bar{background:var(--bar);color:var(--ink);display:flex;align-items:center;gap:4px 12px;flex-wrap:wrap;padding:10px 18px;font-size:15px}
-.sheet .bar img{width:32px;height:32px}
-.sheet .bar .r{margin-left:auto;color:var(--ink2)}
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
-.plan{padding:26px 28px 24px;color:inherit;text-decoration:none;display:grid;grid-template-rows:auto 1fr auto;gap:8px}
-.plan+.plan{border-left:1px solid #D9D0B8}
-a.plan:hover{color:inherit;background:#F1ECDD}
-a.plan:hover .go{text-decoration:underline}
-.plan .icao{font-size:40px;line-height:1}
-.plan .nm{font-size:19px;color:var(--sheet-muted)}
-.plan svg{width:100%;height:auto;max-height:560px;display:block;margin:auto}
-.plan .st{border-top:1px solid #D9D0B8;padding-top:14px;display:flex;justify-content:space-between;gap:12px;font-size:16px}
-.plan .go{color:var(--sheet-brass)}
-.sheet .foot{border-top:1px solid #D9D0B8;color:var(--sheet-muted);font-size:14px;padding:10px 18px;display:flex;flex-wrap:wrap;gap:2px 18px;justify-content:space-between}
-@media(max-width:735px){.plan+.plan{border-left:0;border-top:1px solid #D9D0B8}}
-
-/* two columns: a heading beside its text */
-.split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:16px 56px}
-.split>div>p:first-child{margin-top:4px}
-@media(max-width:800px){.split{grid-template-columns:minmax(0,1fr)}}
-dl.facts{margin:0;border-top:1px solid var(--line)}
-dl.facts div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 20px;padding:13px 0;border-bottom:1px solid var(--line)}
-dl.facts dt{color:var(--brass)}
-dl.facts dd{margin:0}
-@media(max-width:480px){dl.facts div{grid-template-columns:minmax(0,1fr)}}
-
-/* steps and downloads */
-ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
-ol.steps>li{counter-increment:s;position:relative;padding:0 0 30px 58px}
-ol.steps>li::before{content:counter(s);position:absolute;left:0;top:-3px;width:36px;height:36px;border:1px solid var(--brass);border-radius:50%;display:grid;place-items:center;color:var(--brass-hi)}
-ol.steps>li p{margin-top:8px}
-.path{display:flex;align-items:stretch;margin-top:10px;border:1px solid var(--line);background:var(--bar);max-width:760px}
-.path code{flex:1;padding:11px 14px}
-.path button{font:15px var(--serif);color:var(--brass-hi);background:var(--panel);border:0;border-left:1px solid var(--line);min-width:84px;min-height:44px;cursor:pointer}
-.path button:hover{color:var(--ink)}
-.lbl{display:block;margin-top:16px;color:var(--ink2);font-size:15.5px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:3px;background:var(--brass);color:#0F1520;text-decoration:none;font-size:17px}
-.btn:hover{background:var(--brass-hi);color:#0F1520}
-.btn.alt{background:none;border:1px solid var(--brass-dim);color:var(--brass-hi)}
-.btn.alt:hover{border-color:var(--brass-hi);color:var(--ink)}
-.dl{background:var(--panel);border-top:1px solid var(--brass);border-radius:0 0 6px 6px;padding:24px 26px 26px;margin-top:32px}
-.dl p{margin-top:10px}
-.dl .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.sha{margin-top:18px;color:var(--muted);font-size:14.5px}
-.sha code{font-size:12.5px;color:var(--ink2)}
-ul{padding-left:1.1em;margin:12px 0 0}
-li{margin-top:6px}
-ul ::marker{color:var(--brass)}
-ul+h3{margin-top:28px}
-
-footer{background:var(--bar);border-top:1px solid var(--brass-dim);padding:30px 0 40px;color:var(--ink2);font-size:15px}
-footer p{max-width:none;margin:0 0 10px}
-@media(max-width:520px){.wrap{padding:0 18px}.plan{padding:22px 18px}section{padding-top:52px}.hero{padding-top:38px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="assets/site.css?v=e75ffcc5">
+<script>document.documentElement.classList.add('js')</script>
+<script src="assets/site.js?v=afab1b1f" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
-<header class="top"><div class="wrap"><a class="home" href="index.html"><img src="brand/patch/patch-64.png" alt="" width="36" height="36">Airport Scenery</a><nav aria-label="Pages"><a href="index.html">Airports</a><a href="install.html">Install</a><a href="legal.html">Legal</a></nav></div></header>
-<main id="main" class="wrap">
-<section class="hero"><h1>Calgary/Springbank</h1>
-<p class="lead">CYBW, Alberta, Canada. Springbank is a general-aviation airport west of Calgary, with flight schools, private hangars and an air-tanker base in wildfire season. It has no airline gates, so its parking is made up of aprons, flying-club tie-downs and operators&#x27; ramps.</p><div class="dl"><h2>No download yet</h2><p>The layout is drafted and the first buildings are modelled. Nothing has been built for the simulator yet.</p><p>The scenery and its GSX Pro profile will appear here once they have been tested in the simulator.</p></div></section>
-<section><div class="split"><div><h2>The airport</h2></div><dl class="facts">
-<div><dt>Runways</dt><dd>17/35: 5,000 × 98 ft<br>08/26: 3,423 × 100 ft</dd></div>
-<div><dt>Elevation</dt><dd>3,940 ft</dd></div>
-<div><dt>VATSIM</dt><dd>Edmonton FIR (CZEG)</dd></div>
-<div><dt>Parking names</dt><dd>The published chart names no parking at Springbank. Spots will be named by operator or apron and a number.</dd></div>
-<div><dt>Source</dt><dd>NAV CANADA, Canadian Airport Charts, CYBW aerodrome chart, edition of Oct 29 to Dec 24, 2026. Used as a reference; the chart itself is not reproduced.</dd></div>
-</dl></div><div class="sheet"><div class="bar"><img src="brand/patch/patch-64.png" alt="" width="32" height="32"><span>CYBW runways</span><span class="r">North up</span></div><div class="plans"><div class="plan"><span></span><svg viewBox="-77.1 -39.1 362.7 382.8" role="img" aria-label="Plan of the runways at Calgary/Springbank: 17/35, 5,000 ft, 08/26, 3,423 ft" fill="none" font-family="Georgia,Gelasio,serif"><path d="M-0.0 -0.1L0.3 304.7" stroke="#24314A" stroke-width="6.0"/><path d="M-0.1 163.7L208.6 163.8" stroke="#24314A" stroke-width="6.1"/><path d="M271.6 6.9v-28m-5 9l5-9l5 9" stroke="#9A7A3C" stroke-width="1.5"/><g fill="#1D222B"><text x="-0.0" y="-13.1" text-anchor="middle" font-size="18">17</text><text x="0.3" y="329.7" text-anchor="middle" font-size="18">35</text><text x="14.1" y="113.6" text-anchor="start" font-size="14" fill="#5E6775">5,000 ft</text><text x="-53.1" y="169.7" text-anchor="middle" font-size="18">08</text><text x="227.6" y="169.8" text-anchor="middle" font-size="18">26</text><text x="114.7" y="185.8" text-anchor="middle" font-size="14" fill="#5E6775">3,423 ft</text><text x="271.6" y="23.9" text-anchor="middle" font-size="14" fill="#7A5F2B">N</text></g></svg><span></span></div></div><div class="foot"><span>Not for real-world navigation. Runway positions: OurAirports (public domain).</span><span>© 2026 Malcolm Syme · mcsyme11@gmail.com</span></div></div></section>
+<header class="head"><div class="in"><a class="brand" href="index.html"><img src="brand/patch/patch-64.png" alt="" width="34" height="34">Airport Scenery</a><button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button><nav class="nav" id="nav" aria-label="Pages"><a href="cybw.html" aria-current=page>Springbank</a><a href="cyqf.html">Red Deer</a><a href="manager.html">The Manager</a><a href="install.html">Install</a><a href="help.html">Help</a></nav></div><div class="bar" aria-hidden="true"></div></header>
+<main id="main">
+<section class="ph sp"><div class="in"><div><p class="eyebrow">CYBW · Alberta, Canada</p><h1>Calgary/Springbank</h1><p class="lede">Springbank is a general-aviation airport west of Calgary, with flight schools, private hangars and an air-tanker base in wildfire season. It has no airline gates, so its parking is made up of aprons, flying-club tie-downs and operators&#x27; ramps.</p><p><span class="st"><i></i>In development</span></p></div>
+<div class="ap rv"><div class="plan"><svg viewBox="-150.8 -64.2 476 433" role="img" aria-label="Plan of the runways at Calgary/Springbank: 17/35, 5,000 ft, 08/26, 3,423 ft" fill="none" font-family="Georgia,Gelasio,serif"><defs><pattern id="gcybw" width="100.0" height="100.0" patternUnits="userSpaceOnUse"><path d="M100.0 0H0V100.0" stroke="#22304A" stroke-width="1"/></pattern></defs><rect x="-150.8" y="-64.2" width="476" height="433" fill="url(#gcybw)"/><path class="rw" pathLength="1" d="M-0.0 -0.1L0.3 304.7" stroke="#56647D" stroke-width="6.0"/><path class="rw" pathLength="1" d="M-0.1 163.7L208.6 163.8" stroke="#56647D" stroke-width="6.1"/><g class="late"><g class="fly"><path d="M0-7L1.6-1 8 2.5V4L1.6 2.5 1 6 3 7.5V8.5L0 8-3 8.5V7.5L-1 6-1.6 2.5-8 4V2.5L-1.6-1z" fill="#F7F4EB" transform="rotate(90)"/><animateMotion dur="11s" repeatCount="indefinite" rotate="auto" calcMode="spline" keyTimes="0;.8;1" keyPoints="0;1;1" keySplines=".3 .3 .3 1;0 0 1 1" path="M-0.2 -190.1L0.3 274.7"/><animate attributeName="opacity" dur="11s" repeatCount="indefinite" keyTimes="0;.06;.78;.88;1" values="0;1;1;0;0"/></g><path d="M-0.0 -0.1L0.3 304.7" stroke="#EDE6D3" stroke-opacity=".75" stroke-width=".9" stroke-dasharray="7 6"/><circle cx="5.2" cy="-0.1" r=".85" fill="#E2C88E"/><circle cx="-5.2" cy="-0.1" r=".85" fill="#E2C88E"/><circle cx="5.2" cy="12.1" r=".85" fill="#E2C88E"/><circle cx="-5.2" cy="12.1" r=".85" fill="#E2C88E"/><circle cx="5.2" cy="24.2" r=".85" fill="#E2C88E"/><circle cx="-5.2" cy="24.3" r=".85" fill="#E2C88E"/><circle cx="5.2" cy="36.4" r=".85" fill="#E2C88E"/><circle cx="-5.1" cy="36.5" r=".85" fill="#E2C88E"/><circle cx="5.2" cy="48.6" r=".85" fill="#E2C88E"/><circle cx="-5.1" cy="48.6" r=".85" fill="#E2C88E"/><circle cx="5.3" cy="60.8" r=".85" fill="#E2C88E"/><circle cx="-5.1" cy="60.8" r=".85" fill="#E2C88E"/><circle cx="5.3" cy="73.0" r=".85" fill="#E2C88E"/><circle cx="-5.1" cy="73.0" r=".85" fill="#E2C88E"/><circle cx="5.3" cy="85.2" r=".85" fill="#E2C88E"/><circle cx="-5.1" cy="85.2" r=".85" fill="#E2C88E"/><circle cx="5.3" cy="97.4" r=".85" fill="#E2C88E"/><circle cx="-5.1" cy="97.4" r=".85" fill="#E2C88E"/><circle cx="5.3" cy="109.6" r=".85" fill="#E2C88E"/><circle cx="-5.1" cy="109.6" r=".85" fill="#E2C88E"/><circle cx="5.3" cy="121.8" r=".85" fill="#E2C88E"/><circle cx="-5.1" cy="121.8" r=".85" fill="#E2C88E"/><circle cx="5.3" cy="134.0" r=".85" fill="#E2C88E"/><circle cx="-5.0" cy="134.0" r=".85" fill="#E2C88E"/><circle cx="5.3" cy="146.2" r=".85" fill="#E2C88E"/><circle cx="-5.0" cy="146.2" r=".85" fill="#E2C88E"/><circle cx="5.4" cy="158.4" r=".85" fill="#E2C88E"/><circle cx="-5.0" cy="158.4" r=".85" fill="#E2C88E"/><circle cx="5.4" cy="170.6" r=".85" fill="#E2C88E"/><circle cx="-5.0" cy="170.6" r=".85" fill="#E2C88E"/><circle cx="5.4" cy="182.7" r=".85" fill="#E2C88E"/><circle cx="-5.0" cy="182.8" r=".85" fill="#E2C88E"/><circle cx="5.4" cy="194.9" r=".85" fill="#E2C88E"/><circle cx="-5.0" cy="194.9" r=".85" fill="#E2C88E"/><circle cx="5.4" cy="207.1" r=".85" fill="#E2C88E"/><circle cx="-5.0" cy="207.1" r=".85" fill="#E2C88E"/><circle cx="5.4" cy="219.3" r=".85" fill="#E2C88E"/><circle cx="-5.0" cy="219.3" r=".85" fill="#E2C88E"/><circle cx="5.4" cy="231.5" r=".85" fill="#E2C88E"/><circle cx="-4.9" cy="231.5" r=".85" fill="#E2C88E"/><circle cx="5.4" cy="243.7" r=".85" fill="#E2C88E"/><circle cx="-4.9" cy="243.7" r=".85" fill="#E2C88E"/><circle cx="5.5" cy="255.9" r=".85" fill="#E2C88E"/><circle cx="-4.9" cy="255.9" r=".85" fill="#E2C88E"/><circle cx="5.5" cy="268.1" r=".85" fill="#E2C88E"/><circle cx="-4.9" cy="268.1" r=".85" fill="#E2C88E"/><circle cx="5.5" cy="280.3" r=".85" fill="#E2C88E"/><circle cx="-4.9" cy="280.3" r=".85" fill="#E2C88E"/><circle cx="5.5" cy="292.5" r=".85" fill="#E2C88E"/><circle cx="-4.9" cy="292.5" r=".85" fill="#E2C88E"/><circle cx="5.5" cy="304.7" r=".85" fill="#E2C88E"/><circle cx="-4.9" cy="304.7" r=".85" fill="#E2C88E"/><path d="M-0.1 163.7L208.6 163.8" stroke="#EDE6D3" stroke-opacity=".75" stroke-width=".9" stroke-dasharray="7 6"/><circle cx="-0.1" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="-0.1" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="12.2" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="12.2" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="24.5" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="24.5" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="36.7" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="36.7" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="49.0" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="49.0" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="61.3" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="61.3" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="73.6" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="73.6" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="85.8" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="85.8" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="98.1" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="98.1" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="110.4" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="110.4" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="122.7" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="122.7" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="134.9" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="134.9" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="147.2" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="147.2" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="159.5" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="159.5" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="171.8" cy="158.5" r=".85" fill="#E2C88E"/><circle cx="171.8" cy="169.0" r=".85" fill="#E2C88E"/><circle cx="184.0" cy="158.6" r=".85" fill="#E2C88E"/><circle cx="184.0" cy="169.1" r=".85" fill="#E2C88E"/><circle cx="196.3" cy="158.6" r=".85" fill="#E2C88E"/><circle cx="196.3" cy="169.1" r=".85" fill="#E2C88E"/><circle cx="208.6" cy="158.6" r=".85" fill="#E2C88E"/><circle cx="208.6" cy="169.1" r=".85" fill="#E2C88E"/></g><text x="-0.0" y="-15.1" text-anchor="middle" font-size="19" fill="#EDE6D3">17</text><text x="0.3" y="331.7" text-anchor="middle" font-size="19" fill="#EDE6D3">35</text><text x="17.1" y="113.6" text-anchor="start" font-size="15" fill="#9AA2AD">5,000 ft</text><text x="-55.1" y="169.7" text-anchor="middle" font-size="19" fill="#EDE6D3">08</text><text x="229.6" y="169.8" text-anchor="middle" font-size="19" fill="#EDE6D3">26</text><text x="114.7" y="189.8" text-anchor="middle" font-size="15" fill="#9AA2AD">3,423 ft</text><path d="M295.2 -6.2v-30m-6 10l6-10 6 10" stroke="#C0A062" stroke-width="1.5"/><text x="295.2" y="13.8" text-anchor="middle" font-size="15" fill="#C0A062">N</text><path d="M-126.8 339.8v5h100.0v-5" stroke="#9AA2AD"/><text x="-76.8" y="335.8" text-anchor="middle" font-size="14" fill="#9AA2AD">500 m</text></svg></div></div></div></section>
+<section class="sec"><div class="in"><div class="sh rv"><h2>Where Springbank is now</h2></div><div class="rv"><ol class="route" style="--n:7;--at:0.336"><li class="done"><b>Research</b>Every source and its edition date written down</li><li class="now" aria-current=step><b>Layout</b>Drawn from the current chart, being reviewed</li><li class="now" aria-current=step><b>Buildings</b>Two modelled so far</li><li class="next"><b>Scenery</b>Built and seen in the simulator</li><li class="next"><b>GSX profile</b>Made at the finished stands</li><li class="next"><b>Test flights</b>Checked sign by sign against the chart</li><li class="next"><b>Release</b>In the Manager and on this website</li></ol></div></div></section>
+<section class="band"><div class="in two"><div class="model rv" data-src="./viewer.js?v=6e758099" data-models="assets/models/"><img src="assets/models/poster-tower.jpg?v=4ff78804" alt="Springbank's control tower as a 3D model" width="1200" height="825" loading="lazy">
+<div class="ctl"><div class="seg" role="group" aria-label="Building"><button data-model="tower" aria-pressed="true">Tower</button><button data-model="barrel" aria-pressed="false">Hangar</button></div><div class="seg"><button data-wire aria-pressed="false">Wireframe</button></div></div></div>
+<div class="rv"><div class="sh" style="margin-bottom:0"><h2>Real buildings, measured and modelled.</h2><p class="lede">This is Springbank's control tower, the first landmark modelled. Drag it to turn it.</p></div>
+<ul class="points"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15L15 3l6 6L9 21z"/><path d="M7 11l2 2M10 8l3 3M13 5l2 2"/></svg><div><b>Sized from measurements</b>Footprints come from aerial imagery and heights from street-level views. Each one lists what is still to be confirmed.</div></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4l6 6-9 9H5v-6z"/><path d="M12 6l6 6"/></svg><div><b>Made for this project</b>The models and textures are the project's own. Nothing is taken from another scenery.</div></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h8l8 8-8 8-8-8z"/><path d="M8 8v.1"/></svg><div><b>No borrowed logos</b>Business names and logos stay off until their owners agree.</div></li></ul>
+</div></div></section><section class="sec"><div class="in two" style="align-items:start"><div class="rv"><div class="sh" style="margin-bottom:24px"><h2>The airport</h2></div><dl class="facts" style="grid-template-columns:1fr">
+<div><dt>Runways</dt><dd>17/35: 5,000 by 98 ft<br>08/26: 3,423 by 100 ft</dd></div><div><dt>Elevation</dt><dd>3,940 ft</dd></div><div><dt>On VATSIM</dt><dd>Edmonton FIR (CZEG)</dd></div>
+<div><dt>Parking names</dt><dd>The published chart names no parking at Springbank. Spots will be named by operator or apron and a number.</dd></div><div><dt>Source</dt><dd>NAV CANADA, Canadian Airport Charts, CYBW aerodrome chart, edition of Oct 29 to Dec 24, 2026. Used as a reference; the chart itself isn't reproduced.</dd></div></dl></div>
+<div class="rv" style="--d:120ms"><div class="dlb"><h2>No download yet</h2><p>The layout is drafted and the first buildings are modelled. Nothing has been built for the simulator yet.</p><p>Once it is released, it will be one click in the Manager, and a zip here for doing it by hand.</p></div></div></div></section><section class="sec last"><div class="in"><div class="call rv"><div><h2>Found a wrong name?</h2><p>If a sign, taxiway or stand doesn't match, send the airport and what the current chart shows. Corrections go into the next version.</p></div><div class="btns"><a class="btn main" href="mailto:mcsyme11@gmail.com?subject=Airport%20Scenery%3A%20a%20correction">Write to the developer</a><a class="btn line" href="help.html">Get help</a></div></div>
+</div></section>
 </main>
-<footer><div class="wrap"><p>Airport Scenery © 2026 Malcolm Syme · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a></p>
-<p>For flight simulation only. An independent project, not made by, endorsed by or affiliated with Microsoft, Asobo Studio, VATSIM, FSDreamTeam, NAV CANADA, Jeppesen or the airports shown.</p></div></footer>
-<script>document.querySelectorAll('.path button').forEach(b=>b.addEventListener('click',async()=>{
-const c=b.previousElementSibling;try{await navigator.clipboard.writeText(c.textContent);b.textContent='Copied'}
-catch(e){getSelection().selectAllChildren(c);b.textContent='Selected'}setTimeout(()=>b.textContent='Copy',2000)}));</script>
+<footer class="foot"><div class="in"><div class="g"><div class="fb"><img src="brand/patch/patch-256.png" alt="Airport Scenery mission patch" width="92" height="92"><div><b>Airport Scenery</b>Springbank and Red Deer for Microsoft Flight Simulator 2024, by Malcolm Syme.</div></div><div><h2>Airports</h2><ul><li><a href="cybw.html">Calgary/Springbank</a></li><li><a href="cyqf.html">Red Deer Regional</a></li><li><a href="whats-new.html">What's new</a></li></ul></div><div><h2>Using it</h2><ul><li><a href="manager.html">The Manager</a></li><li><a href="install.html">Install</a></li><li><a href="help.html">Help</a></li><li><a href="legal.html">Terms and privacy</a></li></ul></div><div><h2>More by the developer</h2><ul><li><a href="https://mcsyme11-byte.github.io/Flight-Suite-Releases/">Flight Deck Suite</a></li><li><a href="https://mcsyme11-byte.github.io/HotMic-releases/">Hot Mic</a></li><li><a href="https://mcsyme11-byte.github.io/">Portfolio</a></li></ul></div></div>
+<div class="c"><p>© 2026 Malcolm Syme · <a href="mailto:mcsyme11@gmail.com">mcsyme11@gmail.com</a> · All rights reserved. The idea, design, direction and testing are the developer's; the code is written with Claude, an AI coding assistant.</p>
+<p>For flight simulation only, never for real-world navigation. Not made by, endorsed by or affiliated with Microsoft, Asobo Studio, VATSIM, FSDreamTeam, NAV CANADA, Jeppesen or the airports shown.</p></div></div></footer>
 </body>
 </html>
