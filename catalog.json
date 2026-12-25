@@ -8,6 +8,26 @@
   "name": "Airport Scenery Manager",
   "versions": [
    {
+    "version": "0.4.3",
+    "date": "2026-12-25",
+    "tag": "manager-0.4.3",
+    "notes": [
+     "Help and about has a button to the project's page on flightsim.to.",
+     "Corrected: for a moment after starting, the Manager could say that the Community folder wasn't found."
+    ],
+    "requires": [
+     "Windows 10 or 11, 64-bit"
+    ],
+    "files": [
+     {
+      "kind": "manager",
+      "name": "AirportSceneryManager-Setup.exe",
+      "size": 2288128,
+      "sha256": "3f87a7b31f44bc1f1782e630d9a2bce267da59a37d673fb10e01344eb076e81a"
+     }
+    ]
+   },
+   {
     "version": "0.4.2",
     "date": "2026-12-25",
     "tag": "manager-0.4.2",
