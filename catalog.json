@@ -8,6 +8,26 @@
   "name": "Airport Scenery Manager",
   "versions": [
    {
+    "version": "0.3.0",
+    "date": "2026-12-25",
+    "tag": "manager-0.3.0",
+    "notes": [
+     "Cars, people, airside vehicles, airside objects, parked aircraft and plants can be switched on or off, for each airport that offers it. An update keeps your choices.",
+     "The switches are on an airport's Details page and work while MSFS and GSX are closed. No airport is out yet; until the first one is, you can try them in the Manager's demo."
+    ],
+    "requires": [
+     "Windows 10 or 11, 64-bit"
+    ],
+    "files": [
+     {
+      "kind": "manager",
+      "name": "AirportSceneryManager-Setup.exe",
+      "size": 1209856,
+      "sha256": "b8ce91cf2fdfe9878c7bb47d408927ac1acfb62d2c09438c3f5914b540969cee"
+     }
+    ]
+   },
+   {
     "version": "0.2.0",
     "date": "2026-12-25",
     "tag": "manager-0.2.0",
