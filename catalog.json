@@ -8,6 +8,30 @@
   "name": "Airport Scenery Manager",
   "versions": [
    {
+    "version": "0.4.0",
+    "date": "2026-12-25",
+    "tag": "manager-0.4.0",
+    "notes": [
+     "A map shows where every airport is. It works without the internet.",
+     "The airports' cards have pictures: preview renders of the work so far.",
+     "The switches on an airport's Details page show what each part costs in frame rate, with Show everything and Lighter to set them in one go.",
+     "The Details page names every other GSX profile for the same airport, because two profiles for one airport get in each other's way.",
+     "A GSX profile you changed yourself is kept in one folder when the airport is updated or removed. The Manager tells you its name, and Settings opens the folder.",
+     "For the project's own test versions: tidy folders, and an update in one go."
+    ],
+    "requires": [
+     "Windows 10 or 11, 64-bit"
+    ],
+    "files": [
+     {
+      "kind": "manager",
+      "name": "AirportSceneryManager-Setup.exe",
+      "size": 2283520,
+      "sha256": "d7e15af0a4f69207a84423883269620dfb6c4b6ed69a6b2f06ffc78fd2d0fcce"
+     }
+    ]
+   },
+   {
     "version": "0.3.0",
     "date": "2026-12-25",
     "tag": "manager-0.3.0",
@@ -80,7 +104,7 @@
    "region": "Alberta, Canada",
    "package": "malcolmsyme-airport-cybw-springbank",
    "status": "In development",
-   "status_note": "The layout is drafted and the first buildings are modelled. Nothing has been built for the simulator yet.",
+   "status_note": "The layout is drawn and the buildings are modelled. The scenery hasn't been built for the simulator yet.",
    "card": "Flight schools, private hangars and an air-tanker base, just west of Calgary.",
    "intro": "Springbank is a general-aviation airport west of Calgary, with flight schools, private hangars and an air-tanker base in wildfire season. It has no airline gates, so its parking is made up of aprons, flying-club tie-downs and operators' ramps.",
    "parking": "The published chart names no parking at Springbank. Spots will be named by operator or apron and a number.",
@@ -137,19 +161,19 @@
      "Every source and its edition date written down"
     ],
     [
-     "now",
+     "done",
      "Layout",
-     "Drawn from the current chart, being reviewed"
+     "Drawn from the current chart"
     ],
     [
      "now",
      "Buildings",
-     "Two modelled so far"
+     "Modelled, with details still being added"
     ],
     [
-     "next",
+     "now",
      "Scenery",
-     "Built and seen in the simulator"
+     "Written and checked, not yet built for the simulator"
     ],
     [
      "next",
@@ -176,8 +200,8 @@
    "name": "Red Deer Regional",
    "region": "Alberta, Canada",
    "package": "malcolmsyme-airport-cyqf-red-deer",
-   "status": "Planned",
-   "status_note": "Red Deer follows Springbank. The first research is done; the layout is not drawn yet.",
+   "status": "In development",
+   "status_note": "The layout is approved and every building is modelled. The scenery hasn't been built for the simulator yet.",
    "card": "Between Calgary and Edmonton. Its main runway was lengthened in 2016, and its terminal enlarged in 2024.",
    "intro": "Red Deer Regional lies between Calgary and Edmonton. Its main runway was lengthened in 2016 and widened in 2023, and its terminal was enlarged in 2024, so the scenery will follow the airport as it is now.",
    "parking": "Stand names will come from the published charts once they have been checked against the current edition.",
@@ -231,22 +255,22 @@
     [
      "done",
      "Research",
-     "First pass done, Nov 2026"
+     "Every source and its edition date written down"
     ],
     [
-     "next",
+     "done",
      "Layout",
-     "Starts when Springbank's is settled"
+     "Drawn from the current chart and approved"
     ],
     [
-     "next",
+     "done",
      "Buildings",
-     "The enlarged terminal gets its own model"
+     "Every building modelled"
     ],
     [
-     "next",
+     "now",
      "Scenery",
-     "Built and seen in the simulator"
+     "Written and checked, not yet built for the simulator"
     ],
     [
      "next",
