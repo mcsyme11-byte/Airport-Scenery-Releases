@@ -8,6 +8,27 @@
   "name": "Airport Scenery Manager",
   "versions": [
    {
+    "version": "0.2.0",
+    "date": "2026-12-25",
+    "tag": "manager-0.2.0",
+    "notes": [
+     "The Remove question mentions a GSX profile only when one is installed.",
+     "If a file from an earlier change is still open in another program, the next install stops before it changes anything.",
+     "For the project's own test versions: a page that only appears on a PC that has them. Everyone else sees the same Manager as before."
+    ],
+    "requires": [
+     "Windows 10 or 11, 64-bit"
+    ],
+    "files": [
+     {
+      "kind": "manager",
+      "name": "AirportSceneryManager-Setup.exe",
+      "size": 1197568,
+      "sha256": "81f5f57b2ea0583f468236123a72deaceb2dfc3c1ec54d4e5b30a51bc3746575"
+     }
+    ]
+   },
+   {
     "version": "0.1.0",
     "date": "2026-12-22",
     "tag": "manager-0.1.0",
