@@ -140,7 +140,8 @@ a.ap:hover{border-color:var(--brassDim);transform:translateY(-4px);box-shadow:0 
 
 /* Pictures: the project's own renders */
 .photo{border:1px solid var(--stroke2);border-top-color:var(--brassDim);border-radius:10px;overflow:hidden;background:var(--deep)}.photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.photo figcaption{padding:11px 16px;font-size:15px;color:var(--muted);border-top:1px solid var(--stroke)}
-.shots{display:grid;grid-template-columns:1fr 1fr;gap:20px}.shots .photo:first-child{grid-column:1/-1}.small{margin-top:16px;color:var(--muted);font-size:15px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:20px}.shots:not(.even) .photo:first-child{grid-column:1/-1}.small{margin-top:16px;color:var(--muted);font-size:15px}
+@media(max-width:560px){.shots.even{grid-template-columns:1fr}}
 div.ap>img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--stroke)}.facts.one{grid-template-columns:1fr;margin-top:auto;padding-top:10px}.facts.one div{padding:12px 0}
 
 /* Progress route */
