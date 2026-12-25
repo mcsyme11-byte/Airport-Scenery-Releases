@@ -44,8 +44,8 @@ $$('.win[data-live]').forEach(w=>{
   function show(){
     sim.textContent=on?'MSFS is running':'MSFS 2024 found';sim.className='pill simp '+(on?'w':'');
     if(st==='no'){set('Not installed','n','Version 0.1.0, with a GSX profile.');btn('Install',()=>{st=on?'wait':'go';show()})}
-    if(st==='wait'){set('Waiting','w','Starts once MSFS is closed. Nothing in Community changes while it runs.');btn('Cancel',()=>{st='no';show()},1)}
-    if(st==='in'){set('Installed','','Version 0.1.0, with its GSX profile.');btn('Remove',()=>{if(on){line.textContent='Close MSFS first. Nothing in Community changes while it runs.';return}st='no';show()},1)}
+    if(st==='wait'){set('Waiting','w','Starts once MSFS is closed.');btn('Cancel',()=>{st='no';show()},1)}
+    if(st==='in'){set('Installed','','Version 0.1.0, with its GSX profile.');btn('Remove',()=>{if(on){line.textContent='Close MSFS first.';return}st='no';show()},1)}
     if(st==='go'){
       set('Installing','w','Downloading');const p=document.createElement('div'),i=document.createElement('i');p.className='pr';p.append(i);box.replaceChildren(p);
       const steps=[[0,'Downloading'],[.55,'Checking the download'],[.72,'Copying to Community'],[.92,'Adding the GSX profile']],t0=performance.now(),id=++t;

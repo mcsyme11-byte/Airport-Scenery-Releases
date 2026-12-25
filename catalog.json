@@ -251,7 +251,7 @@
      "In the Manager and on this website"
     ]
    ],
-   "source": "NAV CANADA, Canadian Airport Charts, CYBW aerodrome chart, edition of Oct 29 to Dec 24, 2026",
+   "source": "NAV CANADA, Canadian Airport Charts, CYBW aerodrome chart, edition of Dec 24, 2026",
    "versions": []
   },
   {
@@ -264,7 +264,7 @@
    "status_note": "The layout is approved and every building is modelled. Next, its first test version is tried in the simulator.",
    "card": "Between Calgary and Edmonton. Its main runway was lengthened in 2016, and its terminal enlarged in 2024.",
    "intro": "Red Deer Regional lies between Calgary and Edmonton. Its main runway was lengthened in 2016 and widened in 2023, and its terminal was enlarged in 2024, so the scenery will follow the airport as it is now.",
-   "parking": "Stand names will come from the published charts once they have been checked against the current edition.",
+   "parking": "The aprons are numbered as on NAV CANADA's chart.",
    "elevation_ft": 2968,
    "fir": "Edmonton FIR (CZEG)",
    "runways": [
@@ -348,7 +348,7 @@
      "In the Manager and on this website"
     ]
    ],
-   "source": "Jeppesen airport chart 10-9, dated Apr 11, 2025; still to be checked against the current NAV CANADA chart",
+   "source": "NAV CANADA, Canadian Airport Charts, CYQF aerodrome chart, edition of Dec 24, 2026",
    "versions": []
   }
  ]
