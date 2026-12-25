@@ -8,6 +8,25 @@
   "name": "Airport Scenery Manager",
   "versions": [
    {
+    "version": "0.4.1",
+    "date": "2026-12-25",
+    "tag": "manager-0.4.1",
+    "notes": [
+     "Corrected: an update of the Manager could occasionally stop halfway, with the old version still installed. Opening the Manager again and pressing Update got past it."
+    ],
+    "requires": [
+     "Windows 10 or 11, 64-bit"
+    ],
+    "files": [
+     {
+      "kind": "manager",
+      "name": "AirportSceneryManager-Setup.exe",
+      "size": 2284032,
+      "sha256": "c33c0ff5dea1a8d89661625b3b5979f9227737e772f8911bb1b243167ebde59a"
+     }
+    ]
+   },
+   {
     "version": "0.4.0",
     "date": "2026-12-25",
     "tag": "manager-0.4.0",
