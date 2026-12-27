@@ -1,4 +1,4 @@
-// Airport Scenery · menu, scrolling, the taxi demo and the Manager's window · © 2026 Malcolm Syme · mcsyme11@gmail.com
+// Airport Scenery · menu, scrolling, pictures, the taxi demo and the Manager's window · © 2026 Malcolm Syme · mcsyme11@gmail.com
 (()=>{
 const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const menu=$('.menu'),nav=$('.nav'),shut=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')};
@@ -55,6 +55,27 @@ $$('.win[data-live]').forEach(w=>{
   if(sw)sw.onclick=()=>{on=!on;sw.setAttribute('aria-checked',on);if(!on&&st==='wait')st='go';if(st!=='go'||!on)show();else{sim.textContent='MSFS is running';sim.className='pill simp w'}};
   show();
 });
+
+// ---- day and dusk: the range input moves the edge between the two pictures
+$$('.dusk').forEach(d=>{const r=$('input',d),set=()=>d.style.setProperty('--at',r.value+'%');r.oninput=set;set()});
+
+// ---- a picture in full: arrows, swipe and keyboard go through every picture of the page
+const zooms=$$('.zoom');
+if(zooms.length&&window.HTMLDialogElement){
+  const v=document.createElement('dialog'),ic=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;v.className='view';v.setAttribute('aria-label','Pictures');
+  v.innerHTML=`<div class="pane"><button class="x" aria-label="Close">${ic('M6 6l12 12M18 6L6 18')}</button><button class="p" aria-label="Previous picture">${ic('M14.5 5l-7 7 7 7')}</button><img alt=""><button class="n" aria-label="Next picture">${ic('M9.5 5l7 7-7 7')}</button></div><p class="cp" aria-live="polite"></p>`;
+  document.body.append(v);const im=$('img',v),cp=$('.cp',v);let at=0,x0=null;
+  const show=i=>{at=(i+zooms.length)%zooms.length;const z=zooms[at],f=z.closest('figure,.ap'),t=$('img',z);im.src=z.href;im.alt=t.alt;
+    const s=document.createElement('span');s.textContent=`${f.dataset.kind?f.dataset.kind+' · ':''}${at+1} of ${zooms.length}`;cp.textContent=$('figcaption,h3',f).textContent.replace(/\s*A preview render\.$/,'');cp.append(s);
+    [1,-1].forEach(d=>{new Image().src=zooms[(at+d+zooms.length)%zooms.length].href})};
+  zooms.forEach((z,i)=>z.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();show(i);v.showModal();document.documentElement.style.overflow='hidden'}));
+  v.addEventListener('close',()=>{document.documentElement.style.overflow='';zooms[at].focus({preventScroll:true});zooms[at].scrollIntoView({block:'nearest'})});
+  v.addEventListener('click',e=>{const b=e.target.closest('button');if(!b){if(e.target!==im&&!e.target.closest('.cp'))v.close();return}if(b.className==='x')v.close();else show(at+(b.className==='n'?1:-1))});
+  v.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();show(at+d)}});
+  v.addEventListener('pointerdown',e=>{x0=e.pointerType==='touch'&&e.isPrimary?e.clientX:null});
+  v.addEventListener('pointerup',e=>{if(x0===null)return;const d=e.clientX-x0;x0=null;if(Math.abs(d)>50)show(at+(d<0?1:-1))});
+  if(zooms.length<2)$$('.p,.n',v).forEach(b=>b.hidden=true);
+}
 
 // ---- the 3D model: its code (about 170 KB) loads only when it is about to be seen
 const m=$('.model');

@@ -8,6 +8,32 @@
   "name": "Airport Scenery Manager",
   "versions": [
    {
+    "version": "0.5.0",
+    "date": "2026-12-27",
+    "tag": "manager-0.5.0",
+    "notes": [
+     "A new first page, Home: the one thing to know now, with its button, your airports and what's new.",
+     "Every airport's page has more pictures, how far the work is and what is inside.",
+     "Fuglefjella on Svalbard is on the list and the map, marked as being tested.",
+     "The Manager says in words whether MSFS is running and what waits for it. It can update itself during a flight; airports still wait.",
+     "Text size in Settings: normal, large or extra large. Faint text is easier to read.",
+     "Without internet, the airports from the last visit stay on the page.",
+     "After an update, a small window shows what is new, once.",
+     "Corrected: a test version of an unreleased airport was shown as a copy to replace."
+    ],
+    "requires": [
+     "Windows 10 or 11, 64-bit"
+    ],
+    "files": [
+     {
+      "kind": "manager",
+      "name": "AirportSceneryManager-Setup.exe",
+      "size": 3149824,
+      "sha256": "393d23d69c58140f944a05c81c14ca6d4387df40eebc8ff41c363bdf1047cf57"
+     }
+    ]
+   },
+   {
     "version": "0.4.3",
     "date": "2026-12-25",
     "tag": "manager-0.4.3",
@@ -248,11 +274,33 @@
     [
      "next",
      "Release",
-     "In the Manager and on this website"
+     "In the Manager and on the website"
     ]
    ],
    "source": "NAV CANADA, Canadian Airport Charts, CYBW aerodrome chart, edition of Dec 24, 2026",
-   "versions": []
+   "versions": [],
+   "inside": [
+    [
+     "The control tower",
+     "Up the stairs to a cab with five working places. The rooms are the project's own idea."
+    ],
+    [
+     "The Flying Club",
+     "A club room, a classroom and a hangar with two working doors."
+    ],
+    [
+     "The hangar rows",
+     "With the colours, doors and windows their street sides really have."
+    ],
+    [
+     "The air-tanker base",
+     "The retardant plant and its yard, with hoses that are laid out from the simulator's tablet."
+    ],
+    [
+     "Numbered parking",
+     "Every spot is reached by a taxi route."
+    ]
+   ]
   },
   {
    "id": "cyqf",
@@ -261,7 +309,7 @@
    "region": "Alberta, Canada",
    "package": "malcolmsyme-airport-cyqf-red-deer",
    "status": "In development",
-   "status_note": "The layout is approved and every building is modelled. Next, its first test version is tried in the simulator.",
+   "status_note": "The layout is approved and every building is modelled. Its first test version has been tried in the simulator, and what looked wrong is being put right.",
    "card": "Between Calgary and Edmonton. Its main runway was lengthened in 2016, and its terminal enlarged in 2024.",
    "intro": "Red Deer Regional lies between Calgary and Edmonton. Its main runway was lengthened in 2016 and widened in 2023, and its terminal was enlarged in 2024, so the scenery will follow the airport as it is now.",
    "parking": "The aprons are numbered as on NAV CANADA's chart.",
@@ -330,7 +378,7 @@
     [
      "now",
      "Scenery",
-     "First test versions, not yet seen in the simulator"
+     "First seen in the simulator, now being corrected"
     ],
     [
      "next",
@@ -345,10 +393,133 @@
     [
      "next",
      "Release",
-     "In the Manager and on this website"
+     "In the Manager and on the website"
     ]
    ],
    "source": "NAV CANADA, Canadian Airport Charts, CYQF aerodrome chart, edition of Dec 24, 2026",
+   "versions": [],
+   "inside": [
+    [
+     "The terminal of 2024",
+     "The control tower is built into it. The departure room and the cab can be walked into."
+    ],
+    [
+     "The main apron",
+     "With its islands of grass, and old airliners parked where they are stored."
+    ],
+    [
+     "The small hangars",
+     "Private hangars and round-roofed huts along their own taxiways."
+    ],
+    [
+     "Both runways",
+     "17/35 at its present 7,500 ft, and 12/30."
+    ]
+   ]
+  },
+  {
+   "id": "enfu",
+   "page": "svalbard",
+   "icao": "ENFU",
+   "name": "Fuglefjella, Svalbard",
+   "region": "Svalbard, Norway. A made-up place",
+   "package": "malcolmsyme-airport-enfu-svalbard-cabin",
+   "status": "Being tested",
+   "status_note": "The furthest along of the three. Each test version is flown in the simulator, and what looks wrong is put right before the next.",
+   "card": "A Christmas village on a cliff, 78 degrees north, with a longer runway in the valley below.",
+   "intro": "Fuglefjella is a made-up place near Longyearbyen, 78 degrees north. A small village with a short snowy strip lies on top of the cliff, and a longer runway in the valley below. It is on no real chart, and VATSIM controllers won't know it.",
+   "runways": [
+    {
+     "ends": [
+      "16",
+      "34"
+     ],
+     "length_ft": 5906,
+     "width_ft": 148,
+     "from": [
+      78.226696,
+      15.311952
+     ],
+     "to": [
+      78.210862,
+      15.328417
+     ]
+    },
+    {
+     "ends": [
+      "02",
+      "20"
+     ],
+     "length_ft": 1575,
+     "width_ft": 59,
+     "from": [
+      78.208669,
+      15.257588
+     ],
+     "to": [
+      78.212205,
+      15.269695
+     ]
+    }
+   ],
+   "progress": [
+    [
+     "done",
+     "Layout",
+     "Village, valley and the way between them"
+    ],
+    [
+     "done",
+     "Buildings",
+     "Modelled and furnished"
+    ],
+    [
+     "done",
+     "Scenery",
+     "Built and seen in the simulator"
+    ],
+    [
+     "now",
+     "Test flights",
+     "Each version is flown and corrected"
+    ],
+    [
+     "next",
+     "GSX profiles",
+     "Written, to be checked at the stands"
+    ],
+    [
+     "next",
+     "Release",
+     "In the Manager and on the website"
+    ]
+   ],
+   "inside": [
+    [
+     "Furnished houses",
+     "A log house over the fjord, family houses, a bakery and a toy workshop."
+    ],
+    [
+     "Outdoors in the village",
+     "A skating pond, a hot tub on a terrace over the edge, and a sauna."
+    ],
+    [
+     "Two ways down",
+     "A cable car with moving cabins, and a road through a tunnel."
+    ],
+    [
+     "The valley airfield",
+     "An ILS, approach lights on a pier in the sea, a terminal and a hangar."
+    ],
+    [
+     "Doors, fires and lights that work",
+     "Switched from an app on the simulator's tablet."
+    ],
+    [
+     "A station to explore",
+     "A made-up research and defence base with an operations room, a mess hall and workshops."
+    ]
+   ],
    "versions": []
   }
  ]
