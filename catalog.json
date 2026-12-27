@@ -521,6 +521,119 @@
     ]
    ],
    "versions": []
+  },
+  {
+   "id": "cyvr",
+   "icao": "CYVR",
+   "name": "Vancouver International",
+   "region": "British Columbia, Canada",
+   "package": "malcolmsyme-airport-cyvr-vancouver",
+   "status": "Planned",
+   "status_note": "The sources are collected and the runways are measured. The layout comes next. Nothing is built yet, and there is no date.",
+   "card": "The first large airport of the project, on an island beside the sea.",
+   "intro": "Vancouver International lies on Sea Island, between the arms of the Fraser River and the sea. It has two long parallel runways and a shorter one that crosses the southern of them. It is the first large airport of the project.",
+   "parking": "Stands will be named as on NAV CANADA's charts.",
+   "elevation": "7 to 13 ft at the runway ends",
+   "fir": "Vancouver FIR (CZVR)",
+   "runways": [
+    {
+     "ends": [
+      "08R",
+      "26L"
+     ],
+     "length_ft": 12188,
+     "width_ft": 200,
+     "width_to_confirm": true,
+     "from": [
+      49.190098,
+      -123.207858
+     ],
+     "to": [
+      49.184375,
+      -123.157556
+     ],
+     "label_at": 0.25,
+     "label_side": 1
+    },
+    {
+     "ends": [
+      "08L",
+      "26R"
+     ],
+     "length_ft": 9941,
+     "width_ft": 200,
+     "width_to_confirm": true,
+     "from": [
+      49.205212,
+      -123.20114
+     ],
+     "to": [
+      49.200548,
+      -123.160125
+     ],
+     "label_at": 0.5,
+     "label_side": 1
+    },
+    {
+     "ends": [
+      "13",
+      "31"
+     ],
+     "length_ft": 7300,
+     "width_ft": 200,
+     "width_to_confirm": true,
+     "from": [
+      49.199917,
+      -123.200931
+     ],
+     "to": [
+      49.184192,
+      -123.182068
+     ],
+     "label_at": 0.4,
+     "label_side": -1
+    }
+   ],
+   "progress": [
+    [
+     "now",
+     "Research",
+     "Sources collected, with their edition dates"
+    ],
+    [
+     "now",
+     "Layout",
+     "Runways measured, taxiways and stands to follow"
+    ],
+    [
+     "next",
+     "Buildings",
+     "One area at a time"
+    ],
+    [
+     "next",
+     "Scenery",
+     "Tried in the simulator"
+    ],
+    [
+     "next",
+     "GSX profile",
+     "Made at the finished stands"
+    ],
+    [
+     "next",
+     "Test flights",
+     "Checked sign by sign against the chart"
+    ],
+    [
+     "next",
+     "Release",
+     "In the Manager and on the website"
+    ]
+   ],
+   "source": "NAV CANADA, Canadian Airport Charts, CYVR aerodrome chart of Oct 29, 2026, in the edition of Dec 24, 2026",
+   "versions": [],
+   "plan_text": 1.6
   }
  ]
 }
